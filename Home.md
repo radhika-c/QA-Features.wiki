@@ -9,3 +9,9 @@
 |QUIN-3440|Defect|6.Sitemap image URL's to be configurable. | NA |Yes|
 |QUIN-3432|Defect|7.Send published story JSON to WRU. | NA |Yes|
 
+#### Open Issues  
+|JIRA ID|Bug Description|
+|-------|---------------|
+|QUIN-3453|Story Listicle story type is not submitting|
+|QUIN-3423| 1. If we keep "WRU Merchant key" field is empty on Admin -> Settings -> Other page in Itsman then by default it should take default value in url as 100000. But its not taking default value.|
+|QUIN-3423|2. If we deliberately fail a call to WRU API, then in itsman logs it should show message as "Could not send the story to WRU".|
