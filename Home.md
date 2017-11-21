@@ -1,5 +1,5 @@
 ### Platform features for production deploy 22nd NOV 2017  
---------------------------------------------------------- 
+
 - [ ] 1.Trimming of URL spaces in story API.  
 - [ ] 2.False Error on publish.  
 - [ ] 3.Add FB video URL as social elements.  
