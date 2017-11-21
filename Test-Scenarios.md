@@ -11,20 +11,20 @@ Feature 1:
 - [ ]  Verify whether API JS Embeds is also trimmed	
 - [ ]  Video story:	Verify whether Verify whether user will be able to save and publish a story with 
 - [ ]  Video URL with spaces.And spaces are trimmed.	
-- [ ]  External story:Verify whether user will be able to save and publish a story with reference URL with spaces.And spaces are trimmed.   	
+- [ ]  External story:Verify whether user will be able to save and publish a story with reference URL with spaces.And spaces are trimmed.    	
  
 Feature 2: 
 #### False Error on publish: 
 - [ ]  1.create story and save it and try to leave the story false error should not appear.
-- [ ]  2.create story and dono't save a story,error should appear.
-Options
+- [ ]  2.create story and dono't save a story,error should appear.  
+
 Feature 3: 
 #### Scenarios for FB video element url:  
 - [ ]  1.Verify for the post with photo and text.
 - [ ]  2.Verify for post with lot of text.
 - [ ]  3.Verify for post with video and text.
 - [ ]  4.Verify for post with live video.
-- [ ]  5.Verify for post with photo,Video.   
+- [ ]  5.Verify for post with photo,Video.     
 Feature 4:
 #### Add Menu Group:  
 - [ ]  1.Verify when adding menu group it gets added in list.
