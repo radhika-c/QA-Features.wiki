@@ -1,4 +1,6 @@
 Feature 1:  
+#### Trimming of URL spaces in story API:  
+ 
 - [ ]  Text story: Verify whether user will be able to save and publish a story with reference URL with spaces.And spaces are trimmed.  
 - [ ]  Verify whether API reference URL is also trimmed.  
 - [ ]  Verify whether user will be able to save and publish a story with Vidible URL with spaces.And spaces are trimmed.  
