@@ -11,22 +11,22 @@ Feature 1:
 - [ ]  Video URL with spaces.And spaces are trimmed.	
 - [ ]  External story:Verify whether user will be able to save and publish a story with reference URL with spaces.And spaces are trimmed.   	
  
-Feature 2:  
-Feature 3:  
+Feature 2: 
+Feature 3: 
 #### Scenarios for FB video element url:  
 - [ ]  1.Verify for the post with photo and text.
 - [ ]  2.Verify for post with lot of text.
 - [ ]  3.Verify for post with video and text.
 - [ ]  4.Verify for post with live video.
 - [ ]  5.Verify for post with photo,Video.  
-Feature 4:  
+Feature 4:
 #### Add Menu Group:  
 - [ ]  1.Verify when adding menu group it gets added in list.
 - [ ]  2.Verify whether user is able to select from list.
 - [ ]  3.Verify the menu’s under ‘default’ menu group are only seen in amp version.
 - [ ]  4.Verify whether the menu group name given under any menu gets updated in api’s.
 - [ ]  5.Verify only when u assign menu group name to one of the menu then only u will be able to select the same to other menus.  
-Feature 5:  
+Feature 5:
 #### Non Blocking Auto Save:  
 - [ ]  Verify whether the newly added element gets saved once the auto save is triggered.
 - [ ]  Verify whether the deleted element gets removed once the auto  save is triggered.
@@ -63,9 +63,9 @@ jumping issue on auto save
 - [ ]  Irrespective the form is changed or not, Auto save call is triggered(Happens only in Social notificaion tab)
 - [ ]  Auto save for live blog story type not working.    
 Feature 6:  
-#### Sitemap image URL's to be configurable:  
-Feature 7:  
-#### Send published story JSON to WRU:  
+#### Sitemap image URL's to be configurable: 
+Feature 7:
+#### Send published story JSON to WRU:
 
 
 
